@@ -1,0 +1,24 @@
+{
+  "serverUrl": "https://example.com/metrics",
+  "authToken": "",
+  "intervalSeconds": 10,
+  "hostId": "",
+  "verifyTLS": true,
+  "diskInclude": [],
+  "diskExcludeTypes": [
+    "tmpfs",
+    "devtmpfs",
+    "proc",
+    "sysfs",
+    "overlay",
+    "squashfs",
+    "cgroup",
+    "cgroup2",
+    "autofs",
+    "debugfs",
+    "fusectl",
+    "mqueue",
+    "shm"
+  ],
+  "logLevel": "info"
+}
